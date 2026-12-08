@@ -2,6 +2,17 @@ const translations = {
   pt: {
     skip:"Pular para o conteúdo",nav_about:"Sobre",nav_services:"Serviços",nav_method:"Como funciona",nav_founder:"Experiência",nav_contact:"Contato",
     nav_examples:"Exemplos",
+    nav_work:"Projeto demonstrativo",
+    work_eyebrow:"NA PRÁTICA · ESTUDO DE CASO",work_title:'Uma visão completa da operação.<br><span>Um exemplo do que os dados revelam.</span>',work_intro:"Explore um painel demonstrativo de um restaurante fictício. Os indicadores conectam vendas, custos e resultado para mostrar como uma visão integrada apoia decisões melhores.",
+    work_business:"RESTAURANTE · UNIDADE ÚNICA",work_dashboard:"Painel de desempenho",work_period:"Período demonstrativo: novembro de 2026",work_demo:"DADOS FICTÍCIOS",
+    work_revenue:"FATURAMENTO",work_ticket:"TICKET MÉDIO",work_cmv:"CMV",work_result:"RESULTADO OPERACIONAL",work_revenue_note:"vs. mês anterior",work_ticket_note:"3.639 pedidos",work_cmv_note:"meta demonstrativa: 30%",work_result_note:"15,5% da receita",
+    work_chart_title:"Faturamento ao longo do mês",work_chart_sub:"Receita diária · R$",work_chart_period:"NOV 2026",work_revenue_legend:"Faturamento diário",work_chart_note:"Valores ilustrativos",
+    work_cost_title:"Para onde vai a receita?",work_cost_sub:"Composição financeira",work_cost_food:"CMV · Insumos",work_cost_people:"Equipe",work_cost_fixed:"Despesas fixas",work_cost_other:"Outros custos",work_cost_margin:"Resultado operacional",
+    work_analysis_label:"ANÁLISE INTERATIVA",work_analysis_title:"O que os números estão mostrando?",work_tab_overview:"Visão geral",work_tab_sales:"Vendas",work_tab_costs:"Custos",
+    work_overview_head:"O faturamento cresce, mas a margem merece atenção.",work_overview_text:"A receita avançou 8,4%, enquanto o CMV chegou a 31,8%, acima da meta de 30%. A pergunta não é apenas quanto a empresa vendeu, mas quanto desse crescimento permaneceu no resultado.",
+    work_sales_head:"O ticket médio subiu e o volume também importa.",work_sales_text:"Com 3.639 pedidos e ticket médio de R$ 68,30, vale investigar quais dias, horários e produtos concentram as vendas — e se a equipe está dimensionada para esses picos.",
+    work_costs_head:"Pequenas variações de custo afetam o resultado.",work_costs_text:"O CMV está 1,8 ponto percentual acima da meta. Acompanhar desperdício, compras, porcionamento e margem por produto pode ajudar a encontrar a origem dessa diferença.",
+    work_footer:"Exemplo ilustrativo criado para demonstrar possibilidades de análise.",work_disclaimer:"Este estudo de caso é fictício. Os indicadores, cálculos e recomendações de um projeto real dependem dos dados, do segmento e da estrutura de cada empresa.",
     dash_preview:"VISÃO GERAL DO NEGÓCIO",dash_label:"PAINEL EXECUTIVO",dash_title:"Performance overview",dash_demo:"DADOS DEMONSTRATIVOS",dash_revenue:"FATURAMENTO",dash_orders:"VENDAS",dash_ticket:"TICKET MÉDIO",dash_chart_title:"Evolução do faturamento",dash_chart_sub:"Comparativo mensal",dash_source:"FONTES CONECTADAS",dash_status:"Painel ilustrativo",dash_insight:"INSIGHT",dash_insight_text:"Dados em uma única visão.",
     showcase_eyebrow:"EXEMPLOS DE APLICAÇÃO",showcase_title:'Cada negócio tem seus números.<br><span>As perguntas certas fazem a diferença.</span>',showcase_intro:"Veja como diferentes áreas podem ganhar clareza quando as informações certas estão reunidas em um só lugar.",
     example1_tag:"MARKETING",example1_title:"O marketing está trazendo resultado?",example1_text:"Reúna tráfego, campanhas, investimento e conversões para entender quais canais estão atraindo oportunidades.",example1_questions:"Tráfego • Investimento • Leads • Conversões",
@@ -45,6 +56,17 @@ const translations = {
   en: {
     skip:"Skip to content",nav_about:"About",nav_services:"Services",nav_method:"How it works",nav_founder:"Experience",nav_contact:"Contact",
     nav_examples:"Examples",
+    nav_work:"Demo project",
+    work_eyebrow:"IN PRACTICE · CASE STUDY",work_title:'A complete view of the operation.<br><span>See what business data can reveal.</span>',work_intro:"Explore a sample dashboard for a fictional restaurant. It connects sales, costs, and results to show how an integrated view supports better decisions.",
+    work_business:"RESTAURANT · SINGLE LOCATION",work_dashboard:"Performance dashboard",work_period:"Sample period: November 2026",work_demo:"ILLUSTRATIVE DATA",
+    work_revenue:"REVENUE",work_ticket:"AVERAGE ORDER",work_cmv:"FOOD COST",work_result:"OPERATING RESULT",work_revenue_note:"vs. previous month",work_ticket_note:"3,639 orders",work_cmv_note:"sample target: 30%",work_result_note:"15.5% of revenue",
+    work_chart_title:"Revenue throughout the month",work_chart_sub:"Daily revenue · BRL",work_chart_period:"NOV 2026",work_revenue_legend:"Daily revenue",work_chart_note:"Illustrative values",
+    work_cost_title:"Where does the revenue go?",work_cost_sub:"Financial breakdown",work_cost_food:"Food cost",work_cost_people:"Team",work_cost_fixed:"Fixed expenses",work_cost_other:"Other costs",work_cost_margin:"Operating result",
+    work_analysis_label:"INTERACTIVE ANALYSIS",work_analysis_title:"What are the numbers telling us?",work_tab_overview:"Overview",work_tab_sales:"Sales",work_tab_costs:"Costs",
+    work_overview_head:"Revenue is growing, but the margin needs attention.",work_overview_text:"Revenue increased 8.4%, while food cost reached 31.8%, above the 30% target. The question is not only how much the business sold, but how much of that growth remained in the result.",
+    work_sales_head:"Average order value increased, and volume matters too.",work_sales_text:"With 3,639 orders and an average order of R$68.30, it is worth investigating which days, times, and products drive sales — and whether staffing is aligned with those peaks.",
+    work_costs_head:"Small cost changes can affect the bottom line.",work_costs_text:"Food cost is 1.8 percentage points above target. Tracking waste, purchasing, portioning, and product margins can help identify the source of the gap.",
+    work_footer:"Illustrative example created to demonstrate analytical possibilities.",work_disclaimer:"This case study is fictional. Metrics, calculations, and recommendations in a real project depend on each company's data, industry, and structure.",
     dash_preview:"BUSINESS OVERVIEW",dash_label:"EXECUTIVE DASHBOARD",dash_title:"Performance overview",dash_demo:"ILLUSTRATIVE DATA",dash_revenue:"REVENUE",dash_orders:"SALES",dash_ticket:"AVERAGE ORDER",dash_chart_title:"Revenue trend",dash_chart_sub:"Monthly comparison",dash_source:"CONNECTED SOURCES",dash_status:"Illustrative dashboard",dash_insight:"INSIGHT",dash_insight_text:"Your data in one view.",
     showcase_eyebrow:"EXAMPLE USE CASES",showcase_title:'Every business has its numbers.<br><span>The right questions make the difference.</span>',showcase_intro:"See how different business areas gain clarity when the right information is brought together.",
     example1_tag:"MARKETING",example1_title:"Is your marketing driving results?",example1_text:"Bring traffic, campaigns, ad spend, and conversions together to understand which channels are generating opportunities.",example1_questions:"Traffic • Ad spend • Leads • Conversions",
@@ -104,6 +126,20 @@ function setLanguage(language) {
   langButton.setAttribute("aria-label", language === "pt" ? "Switch to English" : "Mudar para português");
 }
 langButton.addEventListener("click", () => setLanguage(currentLanguage === "pt" ? "en" : "pt"));
+
+document.querySelectorAll("[data-demo-tab]").forEach((button) => {
+  button.addEventListener("click", () => {
+    const selected = button.dataset.demoTab;
+    document.querySelectorAll("[data-demo-tab]").forEach((tab) => {
+      const active = tab === button;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-pressed", String(active));
+    });
+    document.querySelectorAll("[data-demo-panel]").forEach((panel) => {
+      panel.hidden = panel.dataset.demoPanel !== selected;
+    });
+  });
+});
 
 const menuToggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".main-nav");
