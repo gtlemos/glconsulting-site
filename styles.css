@@ -149,3 +149,29 @@ h2 em { color: #a98750; font-style: normal; }
 .form-status { min-height: 1.5em; line-height: 1.6; }
 .form-status-success { color: #247a4b; font-weight: 700; }
 .form-status-error { color: #b42318; font-weight: 700; }
+
+
+/* BI positioning refinements */
+.platform-note {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 900px;
+  margin-top: 52px;
+  padding: 24px 27px;
+  border-left: 2px solid var(--gold);
+  background: rgba(16,29,50,.045);
+}
+.platform-note strong {
+  color: var(--navy);
+  font: 700 15px var(--font-display);
+}
+.platform-note span {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.method-section .section-heading h2 span { color: #a98750; }
+@media (max-width: 720px) {
+  .platform-note { margin-top: 38px; padding: 20px; }
+}
