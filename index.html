@@ -23,7 +23,9 @@
       <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
       <nav id="main-nav" class="main-nav">
         <a href="#about" data-i18n="nav_about">Sobre</a>
-        <a href="#services" data-i18n="nav_services">Serviços</a>\n        <a href="#examples" data-i18n="nav_examples">Exemplos</a>
+        <a href="#services" data-i18n="nav_services">Serviços</a>
+        <a href="#examples" data-i18n="nav_examples">Exemplos</a>
+        <a href="#work" data-i18n="nav_work">Projeto demonstrativo</a>
         <a href="#method" data-i18n="nav_method">Como funciona</a>
         <a href="#founder" data-i18n="nav_founder">Experiência</a>
         <a href="#contact" data-i18n="nav_contact">Contato</a>
@@ -152,7 +154,82 @@
         <p class="showcase-disclaimer" data-i18n="showcase_disclaimer">Telas e números meramente ilustrativos. Os indicadores e as integrações são definidos conforme os dados disponíveis e a realidade de cada empresa.</p>
       </div>
     </section>
-\n    <section class="statement-section">
+
+    <section class="work-section section-pad" id="work">
+      <div class="container">
+        <div class="section-heading work-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark" data-i18n="work_eyebrow">NA PRÁTICA · ESTUDO DE CASO</p>
+            <h2 data-i18n="work_title">Uma visão completa da operação.<br><span>Um exemplo do que os dados revelam.</span></h2>
+          </div>
+          <p data-i18n="work_intro">Explore um painel demonstrativo de um restaurante fictício. Os indicadores conectam vendas, custos e resultado para mostrar como uma visão integrada apoia decisões melhores.</p>
+        </div>
+
+        <div class="restaurant-dashboard">
+          <div class="restaurant-dash-top">
+            <div>
+              <span class="restaurant-kicker" data-i18n="work_business">RESTAURANTE · UNIDADE ÚNICA</span>
+              <h3 data-i18n="work_dashboard">Painel de desempenho</h3>
+              <p data-i18n="work_period">Período demonstrativo: novembro de 2026</p>
+            </div>
+            <span class="demo-pill"><i></i><span data-i18n="work_demo">DADOS FICTÍCIOS</span></span>
+          </div>
+
+          <div class="restaurant-kpis">
+            <article class="restaurant-kpi"><span data-i18n="work_revenue">FATURAMENTO</span><strong>R$ 248.600</strong><em class="positive">↗ 8,4%</em><small data-i18n="work_revenue_note">vs. mês anterior</small></article>
+            <article class="restaurant-kpi"><span data-i18n="work_ticket">TICKET MÉDIO</span><strong>R$ 68,30</strong><em class="positive">↗ 3,2%</em><small data-i18n="work_ticket_note">3.639 pedidos</small></article>
+            <article class="restaurant-kpi"><span data-i18n="work_cmv">CMV</span><strong>31,8%</strong><em class="negative">↗ 1,4 p.p.</em><small data-i18n="work_cmv_note">meta demonstrativa: 30%</small></article>
+            <article class="restaurant-kpi"><span data-i18n="work_result">RESULTADO OPERACIONAL</span><strong>R$ 38.540</strong><em class="positive">↗ 6,1%</em><small data-i18n="work_result_note">15,5% da receita</small></article>
+          </div>
+
+          <div class="restaurant-dash-main">
+            <div class="restaurant-chart-card">
+              <div class="restaurant-card-heading"><div><strong data-i18n="work_chart_title">Faturamento ao longo do mês</strong><small data-i18n="work_chart_sub">Receita diária · R$</small></div><span data-i18n="work_chart_period">NOV 2026</span></div>
+              <div class="restaurant-chart">
+                <div class="restaurant-y-axis"><span>12k</span><span>9k</span><span>6k</span><span>3k</span><span>0</span></div>
+                <div class="restaurant-bars" role="img" aria-label="Gráfico demonstrativo de faturamento diário">
+                  <i style="height:48%"></i><i style="height:56%"></i><i style="height:51%"></i><i style="height:68%"></i><i style="height:61%"></i><i style="height:82%"></i><i style="height:74%"></i><i style="height:63%"></i><i style="height:88%"></i><i style="height:78%"></i><i style="height:94%"></i><i style="height:86%"></i><i style="height:100%"></i><i style="height:91%"></i>
+                </div>
+              </div>
+              <div class="restaurant-chart-legend"><span><i></i><span data-i18n="work_revenue_legend">Faturamento diário</span></span><span data-i18n="work_chart_note">Valores ilustrativos</span></div>
+            </div>
+
+            <div class="restaurant-breakdown">
+              <div class="restaurant-card-heading"><div><strong data-i18n="work_cost_title">Para onde vai a receita?</strong><small data-i18n="work_cost_sub">Composição financeira</small></div></div>
+              <div class="cost-row"><div><span data-i18n="work_cost_food">CMV · Insumos</span><b>31,8%</b></div><div class="cost-track"><i style="width:31.8%"></i></div></div>
+              <div class="cost-row"><div><span data-i18n="work_cost_people">Equipe</span><b>27,0%</b></div><div class="cost-track"><i style="width:27%"></i></div></div>
+              <div class="cost-row"><div><span data-i18n="work_cost_fixed">Despesas fixas</span><b>18,2%</b></div><div class="cost-track"><i style="width:18.2%"></i></div></div>
+              <div class="cost-row"><div><span data-i18n="work_cost_other">Outros custos</span><b>7,5%</b></div><div class="cost-track"><i style="width:7.5%"></i></div></div>
+              <div class="cost-row cost-result"><div><span data-i18n="work_cost_margin">Resultado operacional</span><b>15,5%</b></div><div class="cost-track"><i style="width:15.5%"></i></div></div>
+            </div>
+          </div>
+
+          <div class="demo-analysis">
+            <div class="demo-analysis-head">
+              <div><span class="restaurant-kicker" data-i18n="work_analysis_label">ANÁLISE INTERATIVA</span><strong data-i18n="work_analysis_title">O que os números estão mostrando?</strong></div>
+              <div class="demo-tabs" role="group" aria-label="Selecionar análise">
+                <button type="button" class="demo-tab is-active" data-demo-tab="overview" aria-pressed="true" data-i18n="work_tab_overview">Visão geral</button>
+                <button type="button" class="demo-tab" data-demo-tab="sales" aria-pressed="false" data-i18n="work_tab_sales">Vendas</button>
+                <button type="button" class="demo-tab" data-demo-tab="costs" aria-pressed="false" data-i18n="work_tab_costs">Custos</button>
+              </div>
+            </div>
+            <div class="demo-panel" data-demo-panel="overview">
+              <span class="insight-symbol">↗</span><div><strong data-i18n="work_overview_head">O faturamento cresce, mas a margem merece atenção.</strong><p data-i18n="work_overview_text">A receita avançou 8,4%, enquanto o CMV chegou a 31,8%, acima da meta de 30%. A pergunta não é apenas quanto a empresa vendeu, mas quanto desse crescimento permaneceu no resultado.</p></div>
+            </div>
+            <div class="demo-panel" data-demo-panel="sales" hidden>
+              <span class="insight-symbol">＋</span><div><strong data-i18n="work_sales_head">O ticket médio subiu e o volume também importa.</strong><p data-i18n="work_sales_text">Com 3.639 pedidos e ticket médio de R$ 68,30, vale investigar quais dias, horários e produtos concentram as vendas — e se a equipe está dimensionada para esses picos.</p></div>
+            </div>
+            <div class="demo-panel" data-demo-panel="costs" hidden>
+              <span class="insight-symbol">◎</span><div><strong data-i18n="work_costs_head">Pequenas variações de custo afetam o resultado.</strong><p data-i18n="work_costs_text">O CMV está 1,8 ponto percentual acima da meta. Acompanhar desperdício, compras, porcionamento e margem por produto pode ajudar a encontrar a origem dessa diferença.</p></div>
+            </div>
+          </div>
+          <div class="restaurant-dash-footer"><span data-i18n="work_footer">Exemplo ilustrativo criado para demonstrar possibilidades de análise.</span><span>GL CONSULTING · BUSINESS INTELLIGENCE</span></div>
+        </div>
+        <p class="showcase-disclaimer" data-i18n="work_disclaimer">Este estudo de caso é fictício. Os indicadores, cálculos e recomendações de um projeto real dependem dos dados, do segmento e da estrutura de cada empresa.</p>
+      </div>
+    </section>
+
+    <section class="statement-section">
       <div class="container statement-inner">
         <p class="eyebrow" data-i18n="statement_eyebrow">INFORMAÇÕES QUE TRABALHAM JUNTAS</p>
         <h2 data-i18n="statement_title">Marketing, vendas e operação contam partes da mesma história. Nós ajudamos você a enxergar o todo.</h2>
