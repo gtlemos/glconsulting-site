@@ -1,6 +1,14 @@
 const translations = {
   pt: {
     skip:"Pular para o conteúdo",nav_about:"Sobre",nav_services:"Serviços",nav_method:"Como funciona",nav_founder:"Experiência",nav_contact:"Contato",
+    nav_examples:"Exemplos",
+    dash_preview:"VISÃO GERAL DO NEGÓCIO",dash_label:"PAINEL EXECUTIVO",dash_title:"Performance overview",dash_demo:"DADOS DEMONSTRATIVOS",dash_revenue:"FATURAMENTO",dash_orders:"VENDAS",dash_ticket:"TICKET MÉDIO",dash_chart_title:"Evolução do faturamento",dash_chart_sub:"Comparativo mensal",dash_source:"FONTES CONECTADAS",dash_status:"Painel ilustrativo",dash_insight:"INSIGHT",dash_insight_text:"Dados em uma única visão.",
+    showcase_eyebrow:"EXEMPLOS DE APLICAÇÃO",showcase_title:'Cada negócio tem seus números.<br><span>As perguntas certas fazem a diferença.</span>',showcase_intro:"Veja como diferentes áreas podem ganhar clareza quando as informações certas estão reunidas em um só lugar.",
+    example1_tag:"MARKETING",example1_title:"O marketing está trazendo resultado?",example1_text:"Reúna tráfego, campanhas, investimento e conversões para entender quais canais estão atraindo oportunidades.",example1_questions:"Tráfego • Investimento • Leads • Conversões",
+    example2_tag:"VENDAS",example2_title:"Onde estão as oportunidades de venda?",example2_text:"Acompanhe faturamento, ticket médio, produtos, clientes e desempenho por período, unidade ou vendedor.",example2_questions:"Faturamento • Ticket médio • Produtos • Metas",
+    example3_tag:"FINANCEIRO & OPERAÇÕES",example3_title:"O negócio está operando bem?",example3_text:"Conecte receitas, custos, despesas e indicadores operacionais para acompanhar a saúde do negócio.",example3_questions:"Receita • Custos • Margem • Resultado",
+    showcase_disclaimer:"Telas e números meramente ilustrativos. Os indicadores e as integrações são definidos conforme os dados disponíveis e a realidade de cada empresa.",
+
     hero_eyebrow:"BUSINESS INTELLIGENCE & PERFORMANCE",hero_title:"Sua empresa gera dados. <span>Você sabe o que eles estão dizendo?</span>",
     hero_copy:"Conectamos as informações da sua empresa e transformamos dados dispersos em dashboards claros, análises relevantes e decisões melhores.",
     hero_cta:"Converse com a GL",hero_secondary:'Conheça nossas soluções <span aria-hidden="true">→</span>',hero_note:"Conectamos. Analisamos. Você decide com mais clareza.",
@@ -36,6 +44,14 @@ const translations = {
   },
   en: {
     skip:"Skip to content",nav_about:"About",nav_services:"Services",nav_method:"How it works",nav_founder:"Experience",nav_contact:"Contact",
+    nav_examples:"Examples",
+    dash_preview:"BUSINESS OVERVIEW",dash_label:"EXECUTIVE DASHBOARD",dash_title:"Performance overview",dash_demo:"ILLUSTRATIVE DATA",dash_revenue:"REVENUE",dash_orders:"SALES",dash_ticket:"AVERAGE ORDER",dash_chart_title:"Revenue trend",dash_chart_sub:"Monthly comparison",dash_source:"CONNECTED SOURCES",dash_status:"Illustrative dashboard",dash_insight:"INSIGHT",dash_insight_text:"Your data in one view.",
+    showcase_eyebrow:"EXAMPLE USE CASES",showcase_title:'Every business has its numbers.<br><span>The right questions make the difference.</span>',showcase_intro:"See how different business areas gain clarity when the right information is brought together.",
+    example1_tag:"MARKETING",example1_title:"Is your marketing driving results?",example1_text:"Bring traffic, campaigns, ad spend, and conversions together to understand which channels are generating opportunities.",example1_questions:"Traffic • Ad spend • Leads • Conversions",
+    example2_tag:"SALES",example2_title:"Where are your sales opportunities?",example2_text:"Track revenue, average order value, products, customers, and performance by period, location, or salesperson.",example2_questions:"Revenue • Average order • Products • Targets",
+    example3_tag:"FINANCE & OPERATIONS",example3_title:"Is the business operating effectively?",example3_text:"Connect revenue, costs, expenses, and operational indicators to monitor business health.",example3_questions:"Revenue • Costs • Margin • Results",
+    showcase_disclaimer:"Screens and figures are illustrative only. Metrics and integrations are defined according to each company's available data and business context.",
+
     hero_eyebrow:"BUSINESS INTELLIGENCE & PERFORMANCE",hero_title:"Your business generates data. <span>Do you know what it is telling you?</span>",
     hero_copy:"We connect your business information and turn scattered data into clear dashboards, relevant analysis, and better decisions.",
     hero_cta:"Talk to GL Consulting",hero_secondary:'Explore our solutions <span aria-hidden="true">→</span>',hero_note:"We connect. We analyze. You decide with clarity.",
