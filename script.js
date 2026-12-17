@@ -22,7 +22,7 @@ const translations = {
 
     hero_eyebrow:"BUSINESS INTELLIGENCE & PERFORMANCE",hero_title:"Sua empresa gera dados. <span>Você sabe o que eles estão dizendo?</span>",
     hero_copy:"Conectamos e organizamos os dados da sua empresa, transformando informações dispersas em indicadores confiáveis, análises inteligentes e decisões melhores.",
-    hero_cta:"Converse com a GL",hero_secondary:'Conheça nossas soluções <span aria-hidden="true">→</span>',hero_note:"Conectamos. Analisamos. Você decide com mais clareza.",
+    hero_cta:"Pedir diagnóstico gratuito",hero_secondary:'Ver como funciona <span aria-hidden="true">→</span>',hero_note:"Diagnóstico de 30 minutos, sem compromisso. Você sai sabendo quais números acompanhar — e o que eles estão dizendo hoje.",
     about_eyebrow:"SOBRE A GL CONSULTING",about_title:"Os dados já existem. <em>Está na hora de enxergá-los.</em>",
     about_p1:"Sua empresa gera informações todos os dias: visitas ao site, campanhas, vendas, clientes, estoque, custos e resultados. Mas esses dados costumam ficar espalhados em diferentes plataformas, planilhas e sistemas.",
     about_p2:"A GL Consulting organiza esse cenário. Integramos suas fontes de dados, desenvolvemos dashboards personalizados e ajudamos você a entender o desempenho do negócio em uma visão clara e centralizada.",
@@ -46,6 +46,38 @@ const translations = {
     founder_p1:"Com mais de 15 anos de experiência em gestão e operações, Gabriel liderou equipes, coordenou áreas do negócio e trabalhou diretamente com custos, resultados, fornecedores, vendas e processos. Essa vivência permite olhar além dos gráficos e entender o contexto por trás dos indicadores.",
     founder_p2:"É bacharel em Análise de Negócios pela Brigham Young University–Idaho e possui experiência acadêmica e profissional nos Estados Unidos. Sua trajetória combina visão gerencial, análise de negócios e experiência prática em diferentes operações e mercados.",
     founder_p3:"A GL Consulting une conhecimento de dados à experiência real de gestão para entregar informações que fazem sentido para quem precisa tomar decisões todos os dias.",
+    diag_eyebrow:"DIAGNÓSTICO GRATUITO",
+    diag_title:"Comece pelo diagnóstico, <em>não pelo contrato.</em>",
+    diag_intro:"Em 30 minutos, olhamos juntos para as fontes que você já tem — vendas, anúncios, planilhas, custos — e eu te mostro:",
+    diag_cta:"Agendar meu diagnóstico",
+    diag_item1:"Quais indicadores realmente importam para o seu negócio;",
+    diag_item2:"Onde os dados estão se perdendo ou se contradizendo;",
+    diag_item3:"O que dá para automatizar primeiro, com o maior retorno.",
+    diag_note:"Sem trocar de sistema e sem compromisso. Se fizer sentido, montamos o painel; se não, você fica com o mapa.",
+    audience_eyebrow:"PARA QUEM É",
+    audience_title:"Feito para empresas que já vendem — <span>mas decidem no escuro.</span>",
+    audience_intro:"A GL Consulting atende pequenas e médias empresas que têm dados espalhados em planilhas, sistemas e plataformas de anúncio, e precisam de uma visão única para decidir. Funciona especialmente bem para:",
+    audience1_title:"Varejo e e-commerce",
+    audience1_text:"Margem por produto e canal, custo de aquisição e recompra.",
+    audience2_title:"Restaurantes e food service",
+    audience2_text:"Ticket médio, CMV e margem por item do cardápio.",
+    audience3_title:"Serviços e operações",
+    audience3_text:"Produtividade, custo por atendimento e previsibilidade de caixa.",
+    audience_note:"Atendimento remoto para todo o Brasil, com base em Ponta Grossa/PR.",
+    faq_eyebrow:"PERGUNTAS FREQUENTES",
+    faq_title:"Antes de conversar, <em>o essencial.</em>",
+    faq_q1:"Preciso trocar de sistema para contratar?",
+    faq_a1:"Não. Conectamos nas fontes que você já usa — planilhas, GA4, Meta Ads, seu sistema de vendas — e organizamos tudo em um painel só.",
+    faq_q2:"Quanto tempo leva para ver o primeiro painel?",
+    faq_a2:"Depende das fontes, mas a primeira versão costuma sair em 1–2 semanas após o diagnóstico. Você acompanha e pede ajustes antes da entrega final.",
+    faq_q3:"Meus dados ficam seguros?",
+    faq_a3:"Sim. Trabalhamos com acessos somente-leitura sempre que possível, e seus dados continuam sendo seus — nada é compartilhado com terceiros.",
+    faq_q4:"Você atende empresas de outras cidades?",
+    faq_a4:"Sim, o trabalho é remoto. A GL Consulting tem base em Ponta Grossa/PR e atende todo o Brasil.",
+    faq_q5:"Como funciona o acompanhamento mensal?",
+    faq_a5:"Depois do painel pronto, você pode seguir com acompanhamento de performance: leitura dos números, alertas do que mudou e recomendações práticas do que fazer a seguir.",
+    faq_q6:"Quanto custa?",
+    faq_a6:"O diagnóstico é gratuito. Os projetos são fechados por escopo e, no diagnóstico, você já sai com uma proposta fechada, sem surpresa.",
     contact_eyebrow:"VAMOS CONVERSAR",contact_title:"Descubra o que os dados da sua empresa podem revelar.",
     contact_text:"Conte um pouco sobre sua empresa e as ferramentas que utiliza. Vamos entender quais informações podem ser conectadas e como construir uma visão mais clara do seu negócio.",
     contact_email_label:"E-mail",contact_whatsapp_label:"WhatsApp",contact_location_label:"Atuação",contact_location:"Ponta Grossa, Curitiba e atendimento remoto.",
@@ -76,7 +108,7 @@ const translations = {
 
     hero_eyebrow:"BUSINESS INTELLIGENCE & PERFORMANCE",hero_title:"Your business generates data. <span>Do you know what it is telling you?</span>",
     hero_copy:"We connect and organize your business data, turning scattered information into reliable metrics, meaningful analysis, and better decisions.",
-    hero_cta:"Talk to GL Consulting",hero_secondary:'Explore our solutions <span aria-hidden="true">→</span>',hero_note:"We connect. We analyze. You decide with clarity.",
+    hero_cta:"Request a free diagnostic",hero_secondary:'See how it works <span aria-hidden="true">→</span>',hero_note:"A 30-minute diagnostic, no commitment. You leave knowing which numbers to track — and what they are saying today.",
     about_eyebrow:"ABOUT GL CONSULTING",about_title:"The data is already there. <em>It's time to make sense of it.</em>",
     about_p1:"Your business generates information every day: website visits, campaigns, sales, customers, inventory, costs, and results. But that data is often spread across different platforms, spreadsheets, and systems.",
     about_p2:"GL Consulting brings that information together. We integrate your data sources, build custom dashboards, and help you understand business performance through a clear, centralized view.",
@@ -100,6 +132,38 @@ const translations = {
     founder_p1:"With more than 15 years of experience in management and operations, Gabriel has led teams, coordinated business functions, and worked directly with costs, results, suppliers, sales, and processes. This background makes it possible to look beyond charts and understand the business context behind the metrics.",
     founder_p2:"He holds a bachelor's degree in Business Analytics from Brigham Young University–Idaho and has academic and professional experience in the United States. His background combines management perspective, business analysis, and hands-on experience across different operations and markets.",
     founder_p3:"GL Consulting combines data knowledge with real-world management experience to deliver information that makes sense to people making business decisions every day.",
+    diag_eyebrow:"FREE DIAGNOSTIC",
+    diag_title:"Start with the diagnostic, <em>not the contract.</em>",
+    diag_intro:"In 30 minutes, we look together at the sources you already have — sales, ads, spreadsheets, costs — and I show you:",
+    diag_cta:"Book my diagnostic",
+    diag_item1:"Which indicators actually matter for your business;",
+    diag_item2:"Where your data is getting lost or contradicting itself;",
+    diag_item3:"What can be automated first, with the highest return.",
+    diag_note:"No need to switch systems and no commitment. If it makes sense, we build the dashboard; if not, you keep the map.",
+    audience_eyebrow:"WHO IT'S FOR",
+    audience_title:"Built for businesses that already sell — <span>but decide in the dark.</span>",
+    audience_intro:"GL Consulting serves small and mid-sized businesses whose data is scattered across spreadsheets, systems and ad platforms, and who need a single view to decide. It works especially well for:",
+    audience1_title:"Retail and e-commerce",
+    audience1_text:"Margin by product and channel, acquisition cost and repeat purchases.",
+    audience2_title:"Restaurants and food service",
+    audience2_text:"Average ticket, food cost (CMV) and margin by menu item.",
+    audience3_title:"Services and operations",
+    audience3_text:"Productivity, cost per service and cash-flow predictability.",
+    audience_note:"Remote service across Brazil, based in Ponta Grossa/PR.",
+    faq_eyebrow:"FREQUENTLY ASKED QUESTIONS",
+    faq_title:"Before we talk, <em>the essentials.</em>",
+    faq_q1:"Do I need to switch systems to hire you?",
+    faq_a1:"No. We connect to the sources you already use — spreadsheets, GA4, Meta Ads, your sales system — and organize everything into a single dashboard.",
+    faq_q2:"How long until I see the first dashboard?",
+    faq_a2:"It depends on the sources, but the first version usually comes out within 1–2 weeks after the diagnostic. You follow along and request adjustments before final delivery.",
+    faq_q3:"Is my data safe?",
+    faq_a3:"Yes. We work with read-only access whenever possible, and your data remains yours — nothing is shared with third parties.",
+    faq_q4:"Do you serve businesses in other cities?",
+    faq_a4:"Yes, the work is remote. GL Consulting is based in Ponta Grossa/PR and serves all of Brazil.",
+    faq_q5:"How does the monthly follow-up work?",
+    faq_a5:"Once the dashboard is ready, you can continue with performance follow-up: reading the numbers, alerts on what changed and practical recommendations on what to do next.",
+    faq_q6:"How much does it cost?",
+    faq_a6:"The diagnostic is free. Projects are scoped individually and, at the diagnostic, you already leave with a fixed proposal — no surprises.",
     contact_eyebrow:"LET'S TALK",contact_title:"Discover what your business data can reveal.",
     contact_text:"Tell us a little about your business and the tools you use. We'll explore what information can be connected and how to build a clearer view of your performance.",
     contact_email_label:"Email",contact_whatsapp_label:"WhatsApp",contact_location_label:"Based in",contact_location:"Ponta Grossa, Curitiba, Brazil — also available remotely.",
@@ -122,6 +186,7 @@ function setLanguage(language) {
       element.innerHTML = translations[language][key];
     }
   });
+  updateWhatsAppLinks(language);
   langButton.textContent = language === "pt" ? "EN" : "PT";
   langButton.setAttribute("aria-label", language === "pt" ? "Switch to English" : "Mudar para português");
 }
@@ -157,12 +222,16 @@ if (config.email && emailLink) {
   emailLink.href = `mailto:${config.email}`;
   emailLink.textContent = config.email;
 }
-document.querySelectorAll(".whatsapp-link").forEach((link) => {
+function updateWhatsAppLinks(language) {
   const number = (config.whatsapp || "5541987242085").replace(/\D/g, "");
-  link.href = `https://wa.me/${number}`;
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
-});
+  document.querySelectorAll(".whatsapp-link").forEach((link) => {
+    const text = language === "en" ? link.dataset.waEn : link.dataset.waPt;
+    link.href = `https://wa.me/${number}` + (text ? `?text=${encodeURIComponent(text)}` : "");
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+  });
+}
+updateWhatsAppLinks(currentLanguage);
 
 const contactForm = document.getElementById("contact-form");
 const formStatus = document.getElementById("form-status");
