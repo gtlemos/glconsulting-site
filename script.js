@@ -275,3 +275,9 @@ if (contactForm && formStatus && submitButton) {
 
 document.getElementById("year").textContent = new Date().getFullYear();
 setLanguage("pt");
+
+// Sticky header background on scroll
+const siteHeader = document.querySelector(".site-header");
+const onScrollHeader = () => siteHeader.classList.toggle("scrolled", window.scrollY > 24);
+window.addEventListener("scroll", onScrollHeader, { passive: true });
+onScrollHeader();
