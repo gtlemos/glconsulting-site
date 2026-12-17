@@ -307,3 +307,8 @@ h2 em { color: #a98750; font-style: normal; }
 .faq-item[open] summary::after { content:"–"; }
 .faq-item p { margin:0;padding:0 28px 20px 0;color:var(--muted);font-size:13px;line-height:1.75; }
 @media(max-width:800px) { .diagnostic-grid,.faq-grid { grid-template-columns:1fr;gap:32px; } .audience-grid { grid-template-columns:1fr; } }
+
+/* Founder photo */
+.founder-photo { margin:34px 0 0;max-width:360px; }
+.founder-photo img { display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;filter:grayscale(100%);border:1px solid #e5eaf0;box-shadow:14px 14px 0 rgba(198,166,107,.28); }
+@media(max-width:800px) { .founder-photo { max-width:300px;margin-top:26px; } }
