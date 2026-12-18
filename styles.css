@@ -288,7 +288,7 @@ h2 em { color: #a98750; font-style: normal; }
 .diagnostic-section .button { margin-top:14px; }
 .diagnostic-list { margin:6px 0 22px;padding:0;list-style:none; }
 .diagnostic-list li { position:relative;padding:14px 0 14px 30px;border-bottom:1px solid var(--line);color:var(--ink);font-size:14px; }
-.diagnostic-list li::before { content:"↗";position:absolute;left:0;color:#a98750;font-weight:800; }
+.diagnostic-list li::before { content:"";position:absolute;left:0;top:19px;width:14px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a98750' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 18 18 6'/%3E%3Cpath d='M9 6h9v9'/%3E%3C/svg%3E") center/contain no-repeat; }
 .audience-section { background:#fff; }
 .light-heading h2 { color:var(--navy); }
 .light-heading h2 span { color:#a98750; }
@@ -355,3 +355,11 @@ section[id], main [id] { scroll-margin-top: 84px; }
   .hero-dashboard { width: calc(100% - 36px); margin-top: 38px; }
   .dash-float { right: 8px; bottom: -20px; }
 }
+
+/* Inline SVG arrows/icons (avoid iOS emoji rendering of arrow glyphs) */
+.arrow-icon { width:1em; height:1em; display:inline-block; vertical-align:-0.12em; flex:none; }
+.dash-kpi em .arrow-icon, .restaurant-kpi em .arrow-icon { width:.95em; height:.95em; margin-right:1px; }
+.mini-head b .arrow-icon { width:13px; height:13px; display:block; }
+.dash-float>span .arrow-icon { width:15px; height:15px; }
+.service-icon .arrow-icon { width:24px; height:24px; display:block; }
+.insight-symbol .arrow-icon { width:15px; height:15px; }
