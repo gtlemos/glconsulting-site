@@ -331,3 +331,27 @@ section[id], main [id] { scroll-margin-top: 84px; }
 @keyframes wa-pulse { 0%{box-shadow:0 0 0 0 rgba(37,211,102,.45)} 70%{box-shadow:0 0 0 14px rgba(37,211,102,0)} 100%{box-shadow:0 0 0 0 rgba(37,211,102,0)} }
 @media(max-width:640px){ .whatsapp-float{ right:16px; bottom:calc(16px + env(safe-area-inset-bottom)); height:54px; padding:0 15px; } }
 @media(prefers-reduced-motion:reduce){ .whatsapp-float::after{ animation:none; } }
+
+/* Mobile hero: stack content above dashboard (no absolute overlap) */
+@media (max-width: 800px) {
+  .hero { flex-direction: column; align-items: stretch; min-height: 0; padding-bottom: 72px; }
+  .hero-grid { inset: 0; }
+  .hero-content { width: min(600px, calc(100% - 48px)); padding-top: 122px; padding-bottom: 0; }
+  .hero-content .eyebrow, .hero-content h1, .hero-content .hero-copy,
+  .hero-content .hero-actions, .hero-content .hero-note { max-width: 100%; }
+  .hero h1 { font-size: clamp(40px, 10vw, 54px); letter-spacing: -2px; }
+  .hero-copy { margin: 24px 0 28px; }
+  .hero-note { margin-top: 30px; max-width: 100%; }
+  .hero-dashboard { position: relative; top: auto; bottom: auto; left: auto; right: auto;
+    transform: none; width: min(600px, calc(100% - 48px)); margin: 46px auto 0; }
+  .hero-dashboard .dash-window { transform: none; }
+  .dash-float { right: 10px; bottom: -24px; }
+  .hero-side-label { display: none; }
+}
+@media (max-width: 560px) {
+  .hero { padding-bottom: 62px; }
+  .hero-content { width: calc(100% - 36px); padding-top: 112px; }
+  .hero h1 { font-size: clamp(38px, 10.5vw, 46px); letter-spacing: -1.8px; }
+  .hero-dashboard { width: calc(100% - 36px); margin-top: 38px; }
+  .dash-float { right: 8px; bottom: -20px; }
+}
